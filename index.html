@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>鲜果园 - 首页 </title>
+    <style>
+        /* 基础重置与盒子模型应用 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        /* 页面居中: 运用盒子模型 margin auto */
+        header, main, footer {
+            width: 1200px;
+            margin: 0 auto; 
+            background-color: #ffffff;
+        }
+
+        /* 头部样式 */
+        header {
+            padding: 20px; 
+            border-bottom: 2px solid #4CAF50; 
+        }
+
+        header h2 {
+            display: inline-block; 
+            margin-right: 30px;
+            color: #4CAF50;
+        }
+
+        header nav { display: inline-block; }
+        
+        /* 将块级元素转换为行内块元素 */
+        header nav ul li { display: inline-block; }
+
+        header nav ul li a {
+            text-decoration: none;
+            color: #333;
+            padding: 10px 15px; 
+            font-weight: bold;
+        }
+        
+        header nav ul li a:hover { color: #4CAF50; }
+
+        header p { float: right; margin-top: 10px; }
+
+        /* 内容区样式 */
+        main { padding: 20px; }
+
+        .banner-section img {
+            width: 100%; 
+            height: auto;
+            margin: 15px 0; 
+        }
+
+        .products-section { margin-top: 30px; }
+
+        /* 商品卡片转换为行内块并排显示 */
+        article {
+            display: inline-block; 
+            width: 32%; 
+            margin-right: 1%; 
+            padding: 15px; 
+            border: 1px solid #e0e0e0; 
+            text-align: center;
+        }
+
+        article:last-child { margin-right: 0; }
+        article img { width: 80%; margin-bottom: 15px; }
+        article h4 { color: #333; margin-bottom: 10px; }
+        article p { color: #ff6600; font-weight: bold; }
+
+        /* 页脚 */
+        footer {
+            background-color: #4CAF50; 
+            color: white;
+            text-align: center;
+            padding: 40px 0; 
+            margin-top: 30px; 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>🍎 X果园</h2>
+        <nav>
+            <ul>
+                <!-- 互联跳转设置：当前页高亮 -->
+                <li><a href="index.html" style="color: #4CAF50;">首页 </a></li>
+                <li><a href="products.html">全部产品 </a></li>
+                <li><a href="contact.html">响应式详情 </a></li>
+            </ul>
+        </nav>
+        <p>🛒 购物车 (0)</p>
+    </header>
+
+    <main>
+        <section class="banner-section">
+            <img src="banner.jpg" alt="[全场6.5折海报占位图]">
+        </section>
+
+        <section class="products-section">
+            <article>
+                <img src="Screenshot 2026-05-29 142647.JPG" alt="蓝莓">
+                <h4>商品A - 自然成熟蓝莓</h4>
+                <p>9.9元/2盒</p>
+            </article>
+            <article>
+                <img src="Screenshot 2026-05-29 142957.jpg" alt="奇异果">
+                <h4>商品B - 故乡滋味奇异果</h4>
+                <p>超甜多汁</p>
+            </article>
+            <article>
+                <img src="Screenshot 2026-05-29 143031.jpg" alt="沙拉">
+                <h4>商品C - 9种蔬果轻食沙拉</h4>
+                <p>健康搭配</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>CARROT© 2026 鲜果园版权所有 - 任务1页面</p>
+    </footer>
+
+</body>
+</html>

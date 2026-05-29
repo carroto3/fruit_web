@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>鲜果园 - 全部产品 </title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: "Microsoft YaHei", sans-serif; background-color: #f5f5f5; }
+        .container { width: 1200px; margin: 0 auto; background-color: #fff; }
+
+        /* Flexbox 导航布局 */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 30px;
+            border-bottom: 2px solid #eee;
+        }
+
+        .logo { color: #8BC34A; font-size: 24px; font-weight: bold; }
+        
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav ul li a { text-decoration: none; color: #333; font-weight: bold; }
+        nav ul li a:hover, nav ul li a.active { color: #8BC34A; border-bottom: 2px solid #8BC34A; padding-bottom: 5px; }
+        .cart-btn { border: 1px solid #ddd; padding: 8px 15px; cursor: pointer; }
+
+        .main-banner img { width: 100%; display: block; }
+        
+        /* Flexbox 三连横幅 */
+        .promo-banners { display: flex; justify-content: space-between; margin-top: 15px; gap: 15px; padding: 0 30px; }
+        .promo-banners img { width: 33.33%; height: auto; }
+
+        /* Flexbox 左右侧边栏布局 */
+        .content-wrapper { display: flex; margin-top: 30px; padding: 0 30px 50px 30px; gap: 20px; }
+        
+        .sidebar { width: 220px; flex-shrink: 0; }
+        .sidebar-box { border: 1px solid #eee; margin-bottom: 20px; }
+        .sidebar-box h3 { background-color: #8BC34A; color: white; padding: 10px; font-size: 16px; }
+        .sidebar-box ul { list-style: none; padding: 10px; }
+        .sidebar-box ul li { padding: 8px 0; border-bottom: 1px dashed #eee; font-size: 14px; }
+
+        /* CSS Grid 网格布局实现4列商品 */
+        .product-area { flex-grow: 1; }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        /* 定位与样式 */
+        .product-card { border: 1px solid transparent; padding: 15px; text-align: center; transition: all 0.3s; position: relative; }
+        .product-card:hover { border: 1px solid #8BC34A; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .product-card img { width: 100%; margin-bottom: 10px; }
+        .product-card h4 { font-size: 14px; margin-bottom: 5px; }
+        .price-row .current { color: #8BC34A; font-size: 16px; font-weight: bold; }
+        .price-row .old { color: #999; text-decoration: line-through; font-size: 12px; margin-left: 5px; }
+        .buy-btn { background-color: #8BC34A; color: white; border: none; padding: 8px 0; width: 100%; margin-top: 10px; cursor: pointer; border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo">🍎 X果园</div>
+        <nav>
+            <ul>
+                <!-- 互联跳转设置：当前页高亮 -->
+                <li><a href="index.html">首页 </a></li>
+                <li><a href="products.html" class="active">全部产品 </a></li>
+                <li><a href="contact.html">响应式详情 </a></li>
+            </ul>
+        </nav>
+        <div class="cart-btn">🛒 我的购物车 ▾</div>
+    </header>
+
+    <section class="main-banner"><img src="1780058016.jpg" alt="[主海报占位图]"></section>
+    <section class="promo-banners">
+        <img src="1780058021.jpg" alt="[横幅1]"><img src="1780058026.jpg" alt="[横幅2]"><img src="1780058032.jpg" alt="[横幅3]">
+    </section>
+
+    <main class="content-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-box">
+                <h3>产品分类</h3>
+                <ul><li>国产水果</li><li>进口水果</li><li>新鲜时蔬</li></ul>
+            </div>
+            <div class="sidebar-box">
+                <h3>在线客服</h3>
+                <ul><li>📞 电话: 400-xxx-xxx</li><li>🕒 8:30-21:30</li></ul>
+            </div>
+        </aside>
+
+        <section class="product-area">
+            <div class="product-grid">
+                <!-- 生成商品占位 -->
+                <article class="product-card"><img src="1780056598.jpg" alt="商品"><h4>新鲜菠菜 200g</h4><div class="price-row"><span class="current">￥19.0</span><span class="old">￥30.0</span></div><button class="buy-btn">购买</button></article>
+                <article class="product-card"><img src="1780056548.jpg" alt="商品"><h4>进口香蕉 甜糯蕉</h4><div class="price-row"><span class="current">￥49.0</span><span class="old">￥60.0</span></div><button class="buy-btn">购买</button></article>
+                <article class="product-card"><img src="1780056598.jpg" alt="商品"><h4>菲律宾进口凤梨</h4><div class="price-row"><span class="current">￥38.0</span><span class="old">￥50.0</span></div><button class="buy-btn">购买</button></article>
+                <article class="product-card"><img src="1780056621.jpg" alt="商品"><h4>福建特级红心蜜柚</h4><div class="price-row"><span class="current">￥69.0</span><span class="old">￥80.0</span></div><button class="buy-btn">购买</button></article>
+                <article class="product-card"><img src="1780056656.jpg" alt="商品"><h4>广西黄金百香果</h4><div class="price-row"><span class="current">￥39.0</span><span class="old">￥50.0</span></div><button class="buy-btn">购买</button></article>
+                <article class="product-card"><img src="1780056706.jpg" alt="商品"><h4>加力果糖心苹果</h4><div class="price-row"><span class="current">￥39.0</span><span class="old">￥60.0</span></div><button class="buy-btn">购买</button></article>
+                <article class="product-card"><img src="1780056728.jpg" alt="商品"><h4>国产绿心猕猴桃</h4><div class="price-row"><span class="current">￥49.0</span><span class="old">￥60.0</span></div><button class="buy-btn">购买</button></article>
+                <article class="product-card"><img src="1780056778.jpg" alt="商品"><h4>阳光金奇异果</h4><div class="price-row"><span class="current">￥29.0</span><span class="old">￥40.0</span></div><button class="buy-btn">购买</button></article>
+            </div>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
